@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently studying at Vocational High School 1 Surabaya<br>👩‍💻 Web Developer<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ i like singing a lot!
+🔭 I’m currently studying at Vocational High School 1 Surabaya<br>👩‍💻 Web Developer soon to be<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ i like singing a lot!
 
 
 ## 🌐 Socials:
